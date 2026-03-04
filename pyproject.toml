@@ -31,7 +31,7 @@ dependencies = [
     "beautifulsoup4",
     "pydantic==2.5.0",
     "python-dotenv",
-    "requests==2.31.0",
+    "requests==2.32.4",
     "email-validator",
 ]
 
